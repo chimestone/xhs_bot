@@ -1,0 +1,5 @@
+.env
+xhs_profile/
+output/
+__pycache__/
+*.pyc
