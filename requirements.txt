@@ -1,0 +1,5 @@
+zhipuai
+playwright
+python-dotenv
+requests
+Pillow
